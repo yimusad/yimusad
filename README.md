@@ -5,12 +5,13 @@
 <!-- Fun fact: ... -->
 
 👩🏽‍💻 I’m currently working as ... 
-  - a Software Engineering Intern @ LinkedIn (incoming June, 2024)
-  - a Research Assistant @ CCI working on fine tunning LLM's through Reinforcement Learning
-  - a Teaching Assistant  & Dean's Ambassador for the College of Computing & Informatics @ Drexel University
+  - a Teaching Assistant for the College of Computing & Informatics @ Drexel University
 
     
 🔭 In the past, I've worked as ...
+  - a Software Development Engineer Intern @ Amazon as part of the Alexa Org 
+  - a Software Engineering Intern @ LinkedIn as part of the Media Infrastructure Org
+  - a Research Assistant @ CCI working on fine tunning LLM's through Reinforcement Learning
   - an R&D Software Engineering Intern @ iPipeline
   - an Impact Strategy Consulting Extern @ PwC in collaboration with Extern
   - a Peer Mentor for the College of Computing & Informatics @ Drexel University
