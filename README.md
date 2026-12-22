@@ -1,4 +1,4 @@
-# Halla, I'm Yara 👋
+# Hi, I'm Yara 👋
 
 I'm a software engineer on LinkedIn's Developer Infrastructure team. I'm interested in developer tools and how to make AI systems easier to evaluate and operate.
 
